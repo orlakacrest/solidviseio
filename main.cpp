@@ -17,12 +17,6 @@ void greatest_divisor() {
     (void)a;
 }
 
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
-}
-
 void char_frequency() {
     std::string text = "banana";
     int count = 0;
@@ -33,19 +27,18 @@ void char_frequency() {
 }
 
 extern "C" int silver_kite();
-extern "C" void cobalt_ripple();
-extern "C" void quiet_ember();
-extern "C" void prime_thorn();
-extern "C" void brisk_harbor();
+extern "C" void clever_quartz();
+extern "C" void misty_canyon();
+extern "C" void cedar_delta();
+extern "C" void misty_thicket();
 
 int main() {
     double_value();
     greatest_divisor();
-    square_value();
     char_frequency();
-    cobalt_ripple();
-    quiet_ember();
-    prime_thorn();
-    brisk_harbor();
+    clever_quartz();
+    misty_canyon();
+    cedar_delta();
+    misty_thicket();
     return silver_kite();
 }
